@@ -1,29 +1,19 @@
-Hello! Thank you for your message. I'm glad to hear that you are involved in software development in both Java and C#. Cooperation sounds great!
+# Hi, I'm Igor
 
-I have experience in both Java and C#, and I'm here to assist you with any questions or challenges you might encounter during your development journey. Whether you need help with coding, debugging, best practices, or software design, feel free to ask, and I'll do my best to provide you with the information you need.
+Solo full-stack engineer building **AI video clipping pipelines**, **automated content systems**, and **production MVPs**.
 
-Together, we can explore the exciting world of programming and work towards creating high-quality and efficient solutions. If you have any specific projects or ideas in mind, please share them, and we can discuss how to approach them using Java and C#.
+Most of my work lives at the intersection of solid backend engineering (.NET / C#), modern React frontends, and practical AI workflows — turning slow manual processes into reliable, shippable products.
 
-Let's collaborate and make great things happen!
-###
-[![trophy](https://github-profile-trophy.vercel.app/?username=IgorDevR)](https://github.com/ryo-ma/github-profile-trophy)
-###
-###
-###
+### What I build
+- **AI Video Pipelines** — automated long-to-short video clipping, transcription, scoring, and rendering with FFmpeg & multimodal LLMs
+- **Full-Stack MVPs & Automations** — web apps, internal tools, APIs, bots, and end-to-end workflows built fast with AI coding stacks
+- **LLM & Agent Systems** — prompt pipelines, structured outputs, tool calling, and automated evaluation across multiple models
 
-My Skills: [![My Skills](https://skillicons.dev/icons?i=java,spring,idea,maven,gradle,github,postgres,mysql,cs,visualstudio,dotnet,docker,)](https://skillicons.dev)
+### AI & Models
+`Gemini` · `Claude` · `OpenAI GPT` · `Grok` · `MCP` · `AI Agents` · `FFmpeg`
 
-<!--
-**IgorDevR/IgorDevR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Skills
+[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,java,spring,ts,react,vite,python,postgres,sqlite,mysql,docker,git,github,idea,visualstudio)](https://skillicons.dev)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Where to find me
+- **X (Twitter):** [@IgorDevR](https://x.com/IgorDevR) — breakdowns, benchmarks, and build-in-public notes
